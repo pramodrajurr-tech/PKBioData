@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- ✏️ CHANGE THIS: Browser-tab title. -->
+  <title>Education | Pramod Rajoor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,100..900,0..100;1,9..144,100..900,0..100&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ✏️ CHANGE THIS: The menu links and page numbers (01 / 06 etc.) are the same on every page. Only change them if you add or rename a page. -->
+  <header class="top">
+    <a href="index.html" class="logo" aria-label="Home">AK</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="education.html" class="active">Education</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <span class="pg">03 / 06</span>
+    <button class="burger" aria-label="Menu">Menu</button>
+  </header>
+
+  <div class="page">
+
+    <div class="head">
+      <div class="kicker">03 &mdash; Education</div>
+      <h1>
+        <span class="rise"><span>The road</span></span>
+        <span class="rise" style="--d:.12s"><span>I've <em>travelled.</em></span></span>
+      </h1>
+    </div>
+
+    <section class="sec" style="padding-top:60px">
+      <div class="wrap">
+        <!-- scroll to drive along the route -->
+        <div class="route">
+          <svg aria-hidden="true">
+            <path class="base" />
+            <path class="prog" />
+            <circle class="car" r="13" cx="-50" cy="-50" />
+          </svg>
+
+          <div class="station">
+            <!-- ✏️ CHANGE THIS: ENGINEERING: start year, degree, college and university. Change if different. -->
+            <div class="yr">2024<br>&mdash; now</div>
+            <div class="dot"></div>
+            <article class="ecard" data-reveal>
+              <span class="lab">Engineering degree</span>
+              <h2>B.E. Computer Science</h2>
+              <p>SKSVMACET, Laxmeshwar</p>
+              <small>Visvesvaraya Technological University</small>
+            </article>
+          </div>
+
+          <div class="station">
+            <!-- ✏️ CHANGE THIS: 12th / PUC STATION. Put your real college name and passing year below (also replace 'Year: to be added'). -->
+            <div class="yr">12th</div>
+            <div class="dot"></div>
+            <article class="ecard" data-reveal>
+              <span class="lab">Science stream</span>
+              <h2>Vidyanada Gurukul PU College,Kuknoor</h2>
+              <!-- ✏️ CHANGE THIS: <<< Type your PUC college name here (and your marks / year in the small line below it if you want). -->
+              <p>Your PUC College Name</p>
+              <small>Year:2023</small>
+            </article>
+          </div>
+
+          <div class="station">
+            <!-- ✏️ CHANGE THIS: 10th / SSLC STATION. Put your real school name and passing year below (also replace 'Year: to be added'). -->
+            <div class="yr">10th</div>
+            <div class="dot"></div>
+            <article class="ecard" data-reveal>
+              <span class="lab">SSLC</span>
+              <h2>Vidyanada Gurukul High School</h2>
+              <!-- ✏️ CHANGE THIS: <<< Type your school name here. -->
+              <p>Kuknoor</p>
+              <small>Year:2021</small>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <a href="skills.html" class="nextbar" style="--nc:var(--mi)"><small>Next page &rarr;</small><span>Skills</span></a>
+  </div>
+
+  <!-- ✏️ CHANGE THIS: Your name in the big footer text and the © line below it. This footer is the same on every page, so change it in all 6 files. -->
+  <footer class="reveal-foot">
+    <div class="giant"> Pramod<em>Kumar.</em></div>
+    <div class="fmeta">
+      <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="education.html">Education</a><a
+          href="skills.html">Skills</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></nav>
+      <span>&copy; 2026 Pramod Rajoor </span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

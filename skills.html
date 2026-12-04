@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- ✏️ CHANGE THIS: Browser-tab title. -->
+  <title>Skills | Pramod Rajoor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,100..900,0..100;1,9..144,100..900,0..100&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ✏️ CHANGE THIS: The menu links and page numbers (01 / 06 etc.) are the same on every page. Only change them if you add or rename a page. -->
+  <header class="top">
+    <a href="index.html" class="logo" aria-label="Home">AK</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="education.html">Education</a>
+      <a href="skills.html" class="active">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <span class="pg">04 / 06</span>
+    <button class="burger" aria-label="Menu">Menu</button>
+  </header>
+
+  <div class="page">
+
+    <div class="head">
+      <div class="kicker">04 &mdash; Skills</div>
+      <h1>
+        <span class="rise"><span>The periodic</span></span>
+        <span class="rise" style="--d:.12s"><span>table of <em>skills.</em></span></span>
+      </h1>
+    </div>
+
+    <section class="sec" style="padding-top:60px">
+      <div class="wrap">
+        <div class="legend" data-reveal>
+          <span class="l1"><i></i>Languages</span>
+          <span class="l2"><i></i>Web</span>
+          <span class="l3"><i></i>Tools &amp; DevOps</span>
+        </div>
+
+        <!-- ✏️ CHANGE THIS: SKILL TILES. Each line is one skill: <div class="sym">Js</div> is the big symbol (1–2 letters) and <div class="nm">JavaScript</div> is the name. Copy a whole tile line to add a skill, delete a line to remove one. Use class lang (blue), web (orange) or tool (yellow) for the colour. -->
+        <div class="ptable">
+          <div class="tile lang">
+            <div class="n"><span>01</span><span>&#9679;</span></div>
+            <div class="sym">C</div>
+            <div>
+              <div class="nm">C</div>
+              <div class="gr">Language</div>
+            </div>
+          </div>
+          <div class="tile lang">
+            <div class="n"><span>02</span><span>&#9679;</span></div>
+            <div class="sym">Jv</div>
+            <div>
+              <div class="nm">Java</div>
+              <div class="gr">Language</div>
+            </div>
+          </div>
+          <div class="tile lang">
+            <div class="n"><span>03</span><span>&#9679;</span></div>
+            <div class="sym">Go</div>
+            <div>
+              <div class="nm">Go</div>
+              <div class="gr">Language</div>
+            </div>
+          </div>
+          <div class="tile lang">
+            <div class="n"><span>04</span><span>&#9679;</span></div>
+            <div class="sym">Ph</div>
+            <div>
+              <div class="nm">PHP</div>
+              <div class="gr">Language</div>
+            </div>
+          </div>
+          <div class="tile web">
+            <div class="n"><span>05</span><span>&#9679;</span></div>
+            <div class="sym">Ht</div>
+            <div>
+              <div class="nm">HTML</div>
+              <div class="gr">Web</div>
+            </div>
+          </div>
+          <div class="tile web">
+            <div class="n"><span>06</span><span>&#9679;</span></div>
+            <div class="sym">Cs</div>
+            <div>
+              <div class="nm">CSS</div>
+              <div class="gr">Web</div>
+            </div>
+          </div>
+          <div class="tile web">
+            <div class="n"><span>07</span><span>&#9679;</span></div>
+            <div class="sym">Js</div>
+            <div>
+              <div class="nm">JavaScript</div>
+              <div class="gr">Web</div>
+            </div>
+          </div>
+          <div class="tile tool">
+            <div class="n"><span>08</span><span>&#9679;</span></div>
+            <div class="sym">Gt</div>
+            <div>
+              <div class="nm">Git</div>
+              <div class="gr">Tool</div>
+            </div>
+          </div>
+          <div class="tile tool">
+            <div class="n"><span>09</span><span>&#9679;</span></div>
+            <div class="sym">Lx</div>
+            <div>
+              <div class="nm">Linux</div>
+              <div class="gr">Tool</div>
+            </div>
+          </div>
+          <div class="tile tool">
+            <div class="n"><span>10</span><span>&#9679;</span></div>
+            <div class="sym">Dk</div>
+            <div>
+              <div class="nm">Docker</div>
+              <div class="gr">DevOps</div>
+            </div>
+          </div>
+          <div class="tile tool">
+            <div class="n"><span>11</span><span>&#9679;</span></div>
+            <div class="sym">K8</div>
+            <div>
+              <div class="nm">Kubernetes</div>
+              <div class="gr">DevOps</div>
+            </div>
+          </div>
+          <!-- ✏️ CHANGE THIS: 'Learning next' tile. Replace ?? and the text with a technology you want to learn, or delete this line. -->
+          <div class="tile next">
+            <div class="n"><span>12</span><span>?</span></div>
+            <div class="sym">??</div>
+            <div>
+              <div class="nm">Learning next</div>
+              <div class="gr">Coming soon</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ✏️ CHANGE THIS: Three short summaries under the table. Edit the sentences. -->
+        <div class="skillnote">
+          <div data-reveal>
+            <h3>Languages</h3>
+            <p>C, Java, Go and PHP for building logic and back-end services.</p>
+          </div>
+          <div data-reveal style="--d:.1s">
+            <h3>Web</h3>
+            <p>HTML, CSS and JavaScript for interfaces that run in the browser.</p>
+          </div>
+          <div data-reveal style="--d:.2s">
+            <h3>Tools &amp; DevOps</h3>
+            <p>Git, Linux, Docker and Kubernetes for shipping and running software.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <a href="projects.html" class="nextbar" style="--nc:var(--or)"><small>Next page
+        &rarr;</small><span>Projects</span></a>
+  </div>
+
+  <!-- ✏️ CHANGE THIS: Your name in the big footer text and the © line below it. This footer is the same on every page, so change it in all 6 files. -->
+  <footer class="reveal-foot">
+    <div class="giant"> Pramod<em>Kumar.</em></div>
+    <div class="fmeta">
+      <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="education.html">Education</a><a
+          href="skills.html">Skills</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></nav>
+      <span>&copy; 2026 Pramod Rajoor </span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

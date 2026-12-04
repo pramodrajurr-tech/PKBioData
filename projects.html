@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- ✏️ CHANGE THIS: Browser-tab title. -->
+  <title>Projects | Pramod Rajoor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,100..900,0..100;1,9..144,100..900,0..100&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ✏️ CHANGE THIS: The menu links and page numbers (01 / 06 etc.) are the same on every page. Only change them if you add or rename a page. -->
+  <header class="top">
+    <a href="index.html" class="logo" aria-label="Home">AK</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="education.html">Education</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html" class="active">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <span class="pg">05 / 06</span>
+    <button class="burger" aria-label="Menu">Menu</button>
+  </header>
+
+  <div class="page">
+
+    <div class="head">
+      <div class="kicker">05 &mdash; Projects</div>
+      <h1>
+        <span class="rise"><span>Things I've</span></span>
+        <span class="rise" style="--d:.12s"><span><em>built.</em></span></span>
+      </h1>
+    </div>
+
+    <section class="sec" style="padding-top:60px">
+      <div class="wrap">
+        <div class="stack">
+
+          <!-- ✏️ CHANGE THIS: PROJECT 1. Change the title (h3), the description (p) and the tags (<span> items). Add a link with: <a class="btn" href="https://github.com/you/project">View code</a> -->
+          <article class="card proj c1" style="--i:0">
+            <div>
+              <div class="no">PROJECT 01</div>
+              <h3>Rural<br>Works</h3>
+              <p>A platform designed to help rural people find available work and allow users to post job opportunities.
+              </p>
+              <div class="tags"><span>Web platform</span><span>Job listings</span><span>Community</span></div>
+            </div>
+            <div class="win" aria-hidden="true">
+              <div class="bar"><i></i><i></i><i></i><u>illustrative preview</u></div>
+              <div class="body">
+                <div class="job">
+                  <div class="av"></div>
+                  <div class="ln"><i></i><i></i></div><em>OPEN</em>
+                </div>
+                <div class="job">
+                  <div class="av"></div>
+                  <div class="ln"><i></i><i></i></div><em>OPEN</em>
+                </div>
+                <div class="job">
+                  <div class="av"></div>
+                  <div class="ln"><i></i><i></i></div><em>OPEN</em>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ✏️ CHANGE THIS: PROJECT 2. Same: title, description and tags. The little chat window on the right is only a decorative preview. -->
+          <article class="card proj c2" style="--i:1">
+            <div>
+              <div class="no">PROJECT 02</div>
+              <h3>AI WhatsApp<br>Chatbot</h3>
+              <p>An AI-powered WhatsApp chatbot that answers questions using database information and learns from new
+                administrator responses.</p>
+              <div class="tags"><span>AI</span><span>WhatsApp</span><span>Database</span><span>Self-learning</span>
+              </div>
+            </div>
+            <div class="win" aria-hidden="true">
+              <div class="bar"><i></i><i></i><i></i><u>illustrative preview</u></div>
+              <div class="body">
+                <div class="bub me">Hi! I have a question.</div>
+                <div class="bub bot">Sure, let me check the database for you.</div>
+                <div class="bub bot typing"><s></s><s></s><s></s></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ✏️ CHANGE THIS: PROJECT 3 is a 'coming soon' card. Replace it with a real project (copy PROJECT 1) or delete the whole <article> block. -->
+          <article class="card proj c3" style="--i:2">
+            <div>
+              <div class="no">PROJECT 03</div>
+              <h3>Next one<br>loading&hellip;</h3>
+              <p>Always building, always learning. The next idea is already in progress.</p>
+              <div class="loadbar"><i></i></div>
+            </div>
+            <div class="big">+</div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <a href="contact.html" class="nextbar" style="--nc:var(--bl)"><small>Next page
+        &rarr;</small><span>Contact</span></a>
+  </div>
+
+  <!-- ✏️ CHANGE THIS: Your name in the big footer text and the © line below it. This footer is the same on every page, so change it in all 6 files. -->
+  <footer class="reveal-foot">
+    <div class="giant"> Pramod<em>Kumar.</em></div>
+    <div class="fmeta">
+      <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="education.html">Education</a><a
+          href="skills.html">Skills</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></nav>
+      <span>&copy; 2026 Pramod Rajoor </span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
